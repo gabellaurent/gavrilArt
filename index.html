@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GavrilArt | Digital Art, Commissions & Adoptables</title>
+  <meta name="description" content="Official website of GavrilArt. Order custom digital art commissions, fantasy character illustrations, Kobolds, Dragons, and browse adoptable auctions.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Decorative Mesh -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-mark"><i class="fa-solid fa-dragon"></i></span>
+        <span class="logo-text">Gavril<span class="highlight">Art</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#about"><i class="fa-regular fa-user"></i> About</a>
+        <a href="#pricing"><i class="fa-solid fa-tags"></i> Pricing</a>
+        <a href="#calculator"><i class="fa-solid fa-calculator"></i> Calculator</a>
+        <a href="#portfolio"><i class="fa-regular fa-images"></i> Portfolio</a>
+        <a href="#adoptables"><i class="fa-solid fa-gavel"></i> Adoptables</a>
+        <a href="#terms"><i class="fa-solid fa-file-contract"></i> Terms & FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-badge status-open" title="Commission Status">
+          <span class="pulse-dot"></span>
+          <span class="status-text">Commissions Open</span>
+        </div>
+        <a href="#calculator" class="btn btn-primary btn-sm">Order Commission</a>
+        <button class="mobile-toggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-paint-brush"></i> Digital Artist & Character Designer
+          </div>
+          <h1 class="hero-title">
+            Bringing Your Ideas to Life with <span class="gradient-text">Epic Fantasy Art</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Specializing in Anthro characters, Dragons, Kobolds, and mythical creatures. Check out my pricing table, calculate your custom order in real-time, or bid on exclusive adoptables!
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#calculator" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-wand-magic-sparkles"></i> Estimate Commission
+            </a>
+            <a href="#portfolio" class="btn btn-secondary btn-lg">
+              <i class="fa-regular fa-images"></i> View Portfolio
+            </a>
+            <a href="#adoptables" class="btn btn-outline btn-lg">
+              <i class="fa-solid fa-fire"></i> Active Adoptables (<span class="badge-count">1 New</span>)
+            </a>
+          </div>
+
+          <!-- Social Bar -->
+          <div class="social-bar">
+            <span class="social-label">Find me on:</span>
+            <div class="social-links">
+              <a href="https://x.com/meitsmega" target="_blank" rel="noopener" class="social-chip" title="Twitter / X">
+                <i class="fa-brands fa-x-twitter"></i> X (@meitsmega)
+              </a>
+              <a href="https://www.deviantart.com/gavrilarts" target="_blank" rel="noopener" class="social-chip" title="DeviantArt">
+                <i class="fa-brands fa-deviantart"></i> DeviantArt
+              </a>
+              <a href="https://www.reddit.com/user/Gavrilart/" target="_blank" rel="noopener" class="social-chip" title="Reddit">
+                <i class="fa-brands fa-reddit-alien"></i> Reddit
+              </a>
+              <a href="https://ych.commishes.com/user/gavrilart/" target="_blank" rel="noopener" class="social-chip chip-ych" title="YCH.commishes">
+                <i class="fa-solid fa-gavel"></i> YCH.commishes
+              </a>
+              <a href="https://discord.com/users/megazhero" target="_blank" rel="noopener" class="social-chip chip-discord" title="Discord: megazhero">
+                <i class="fa-brands fa-discord"></i> Discord (@megazhero)
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-preview-card">
+          <div class="featured-artwork-wrapper">
+            <span class="artwork-tag"><i class="fa-solid fa-crown"></i> Featured Adopt</span>
+            <img src="necro_kobold_up_for_adopt__open___15_08_2026__by_gavrilarts_dmn1uhq-fullview.jpg" alt="Necro Kobold Adoptable" class="hero-art-img">
+            <div class="art-details">
+              <h3>Necro Kobold Adoptable</h3>
+              <p>Active Auction on YCH.commishes • Bidding Open</p>
+              <a href="https://ych.commishes.com/user/gavrilart/" target="_blank" class="btn btn-sm btn-primary mt-2">
+                <i class="fa-solid fa-external-link"></i> Go to Auction
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Bio & Expertise</span>
+          <h2 class="section-title">About GavrilArt</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card main-bio">
+            <div class="bio-icon"><i class="fa-solid fa-dragon"></i></div>
+            <h3>Hello, I'm GavrilArt!</h3>
+            <p>
+              I am a digital illustrator passionate about designing unique characters, fantasy artwork, and creature concepts. My primary focus revolves around anthropomorphic creatures (Anthro / Furry), legendary Kobolds, Dragons, and tabletop RPG characters.
+            </p>
+            <p>
+              I create custom commission pieces ranging from single character portraits to full illustrative scenes, reference sheets, and high-quality exclusive Adoptables.
+            </p>
+
+            <div class="stats-row">
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Original Work</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">PayPal / Stripe</span>
+                <span class="stat-label">Worldwide Payments</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">4K HD</span>
+                <span class="stat-label">High-Res Delivery</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card skills-card">
+            <h3><i class="fa-solid fa-layer-group"></i> What I Love Drawing:</h3>
+            <ul class="check-list">
+              <li><i class="fa-solid fa-check text-success"></i> Kobolds, Dragons & Reptilian Characters</li>
+              <li><i class="fa-solid fa-check text-success"></i> Anthro / Furry Characters</li>
+              <li><i class="fa-solid fa-check text-success"></i> Fantasy Creatures & D&D / RPG Art</li>
+              <li><i class="fa-solid fa-check text-success"></i> Armored Warriors & Complex Weapons</li>
+              <li><i class="fa-solid fa-check text-success"></i> Full Illustrative Scenes & Detailed Environments</li>
+              <li><i class="fa-solid fa-check text-success"></i> Unique Adoptables & Character Designs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section pricing-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Base Rates</span>
+          <h2 class="section-title">Commission Pricing</h2>
+          <p class="section-description">
+            Transparent pricing in US Dollars ($ USD). Worldwide payments accepted via PayPal, Stripe, and YCH.commishes.
+          </p>
+        </div>
+
+        <div class="pricing-cards-grid">
+          <!-- Option 1 -->
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <span class="plan-type">Essential Tier</span>
+              <h3 class="plan-title">Simple Background Illustration</h3>
+              <div class="price-box">
+                <span class="currency">$</span>
+                <span class="amount">55</span>
+                <span class="period">USD / character</span>
+              </div>
+              <p class="price-note">Clean, rendered artwork with a neutral or simple background</p>
+            </div>
+            <div class="pricing-body">
+              <ul class="feature-list">
+                <li><i class="fa-solid fa-check"></i> <strong>1 Full Character</strong> (Full Body / Fully Rendered)</li>
+                <li><i class="fa-solid fa-check"></i> <strong>Simple Background:</strong> Solid, Gradient, or Transparent PNG</li>
+                <li><i class="fa-solid fa-check"></i> High Resolution (300 DPI PNG File)</li>
+                <li><i class="fa-solid fa-check"></i> Rough Sketch Approval & Color Adjustments</li>
+                <li><i class="fa-solid fa-check"></i> Personal Use Included (Avatars, Social Media, RPG)</li>
+              </ul>
+            </div>
+            <div class="pricing-footer">
+              <a href="#calculator" onclick="selectPricingPreset('simple')" class="btn btn-secondary btn-block">
+                <i class="fa-solid fa-calculator"></i> Select in Calculator
+              </a>
+            </div>
+          </div>
+
+          <!-- Option 2 (Featured) -->
+          <div class="pricing-card featured">
+            <div class="badge-featured"><i class="fa-solid fa-star"></i> Most Popular</div>
+            <div class="pricing-header">
+              <span class="plan-type">Full Scene Tier</span>
+              <h3 class="plan-title">Custom Scene / Detailed Background</h3>
+              <div class="price-box">
+                <span class="currency">$</span>
+                <span class="amount">75</span>
+                <span class="period">USD / piece</span>
+              </div>
+              <p class="price-note">Complete illustration set in a rich custom environment</p>
+            </div>
+            <div class="pricing-body">
+              <ul class="feature-list">
+                <li><i class="fa-solid fa-check"></i> <strong>1 Full Character</strong> (Full Rendered Detail)</li>
+                <li><i class="fa-solid fa-check"></i> <strong>Custom Environment:</strong> Dungeons, Forests, Magical Effects & Scenery</li>
+                <li><i class="fa-solid fa-check"></i> Dynamic Lighting & Advanced Composition</li>
+                <li><i class="fa-solid fa-check"></i> Ultra High Resolution (300 DPI - 4K HD)</li>
+                <li><i class="fa-solid fa-check"></i> Direct WIP Updates via Discord</li>
+              </ul>
+            </div>
+            <div class="pricing-footer">
+              <a href="#calculator" onclick="selectPricingPreset('custom')" class="btn btn-primary btn-block">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Select in Calculator
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section id="calculator" class="section calculator-section">
+      <div class="container">
+        <div class="calculator-wrapper">
+          <div class="calculator-header text-center">
+            <span class="section-subtitle">Real-Time Estimator</span>
+            <h2><i class="fa-solid fa-calculator highlight"></i> Commission Price Calculator</h2>
+            <p>Customize your commission parameters below to calculate the total price and generate your order summary.</p>
+          </div>
+
+          <div class="calculator-grid">
+            <!-- Controls Form -->
+            <div class="calc-controls">
+              <!-- Step 1: Background Type -->
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-image"></i> 1. Background / Scene Type:</label>
+                <div class="radio-cards">
+                  <label class="radio-card active" id="bg-simple-label">
+                    <input type="radio" name="bgType" value="55" checked onchange="updateCalculator()">
+                    <div class="radio-content">
+                      <span class="radio-title">Simple Background</span>
+                      <span class="radio-desc">Solid color, gradient or transparent</span>
+                      <span class="radio-price">$55 USD</span>
+                    </div>
+                  </label>
+
+                  <label class="radio-card" id="bg-custom-label">
+                    <input type="radio" name="bgType" value="75" onchange="updateCalculator()">
+                    <div class="radio-content">
+                      <span class="radio-title">Custom Scene</span>
+                      <span class="radio-desc">Detailed environment & scenery</span>
+                      <span class="radio-price">$75 USD</span>
+                    </div>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 2: Number of Characters -->
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-users"></i> 2. Number of Characters:</label>
+                <select id="charCount" class="form-control" onchange="updateCalculator()">
+                  <option value="1">1 Character (Included in base price)</option>
+                  <option value="2">2 Characters (+ $40 USD)</option>
+                  <option value="3">3 Characters (+ $75 USD)</option>
+                  <option value="4">4 Characters (+ $110 USD)</option>
+                </select>
+              </div>
+
+              <!-- Step 3: Addons / Extras -->
+              <div class="form-group">
+                <label class="form-label"><i class="fa-solid fa-puzzle-piece"></i> 3. Optional Add-ons:</label>
+                <div class="checkbox-list">
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="extraProps" value="10" onchange="updateCalculator()">
+                    <span>Extremely complex armor or oversized weapons (+ $10 USD)</span>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="commercialUse" value="50" onchange="updateCalculator()">
+                    <span>Commercial Rights License (Games, Books, Merch) (+ $50 USD)</span>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="fastDelivery" value="25" onchange="updateCalculator()">
+                    <span>Priority Express Rush Order (+ $25 USD)</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Step 4: Client Info -->
+              <div class="form-group">
+                <label class="form-label" for="clientContact"><i class="fa-regular fa-id-card"></i> 4. Your Name / Contact (Discord / Twitter / Email):</label>
+                <input type="text" id="clientContact" class="form-control" placeholder="e.g. YourUser#1234 or @your_twitter" oninput="updateOrderSummary()">
+              </div>
+            </div>
+
+            <!-- Summary & Result Card -->
+            <div class="calc-summary">
+              <div class="summary-box">
+                <div class="summary-header">
+                  <h3>Order Summary</h3>
+                  <span class="live-tag">Live Quote</span>
+                </div>
+
+                <div class="price-display">
+                  <div class="usd-price">
+                    <span class="label">Total Estimate:</span>
+                    <span class="value" id="totalUSD">$55 USD</span>
+                  </div>
+                </div>
+
+                <div class="summary-preview">
+                  <label class="form-label">Formatted Order Note:</label>
+                  <textarea id="orderSummaryText" class="code-area" readonly></textarea>
+                </div>
+
+                <div class="summary-actions">
+                  <button onclick="copyOrderSummary()" class="btn btn-primary btn-block">
+                    <i class="fa-regular fa-copy"></i> Copy Order Summary to Clipboard
+                  </button>
+                  <div class="direct-contact-btns mt-2">
+                    <a href="https://discord.com/users/megazhero" target="_blank" class="btn btn-discord btn-sm">
+                      <i class="fa-brands fa-discord"></i> Send via Discord (@megazhero)
+                    </a>
+                    <a href="https://x.com/meitsmega" target="_blank" class="btn btn-twitter btn-sm">
+                      <i class="fa-brands fa-x-twitter"></i> Send via Twitter/X
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Art Gallery</span>
+          <h2 class="section-title">Recent Artwork & Portfolio</h2>
+          <p class="section-description">Click on any piece to open the high-resolution lightbox viewer.</p>
+
+          <div class="portfolio-filters mt-4">
+            <button class="filter-btn active" data-filter="all">All Art</button>
+            <button class="filter-btn" data-filter="kobolds">Kobolds & Dragons</button>
+            <button class="filter-btn" data-filter="adoptables">Adoptables</button>
+            <button class="filter-btn" data-filter="custom">Commissions</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Item 1: Necro Kobold -->
+          <div class="portfolio-item" data-category="kobolds adoptables">
+            <div class="portfolio-card" onclick="openLightbox('necro_kobold_up_for_adopt__open___15_08_2026__by_gavrilarts_dmn1uhq-fullview.jpg', 'Necro Kobold Adoptable (OPEN)', 'Necromancer Kobold creature with spiritual energy staff. Currently open for bidding.')">
+              <img src="necro_kobold_up_for_adopt__open___15_08_2026__by_gavrilarts_dmn1uhq-fullview.jpg" alt="Necro Kobold" loading="lazy">
+              <div class="portfolio-overlay">
+                <span class="cat-tag">Adoptable OPEN</span>
+                <h4>Necro Kobold</h4>
+                <p><i class="fa-solid fa-magnifying-glass-plus"></i> Expand Artwork</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Custom Kobold Fighter -->
+          <div class="portfolio-item" data-category="kobolds adoptables">
+            <div class="portfolio-card" onclick="openLightbox('adoptable___custom_kobold_fighter__closed__by_gavrilarts_dhrqb5b-fullview.jpg', 'Custom Kobold Fighter (CLOSED)', 'Heavy armored Kobold warrior with a flaming sword.')">
+              <img src="adoptable___custom_kobold_fighter__closed__by_gavrilarts_dhrqb5b-fullview.jpg" alt="Custom Kobold Fighter" loading="lazy">
+              <div class="portfolio-overlay">
+                <span class="cat-tag">Adoptable Closed</span>
+                <h4>Custom Kobold Fighter</h4>
+                <p><i class="fa-solid fa-magnifying-glass-plus"></i> Expand Artwork</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: Custom Kobold Raffle -->
+          <div class="portfolio-item" data-category="kobolds custom">
+            <div class="portfolio-card" onclick="openLightbox('custom_kobold_created_for_the_raffle_winner__by_gavrilarts_dhr99h2-fullview.jpg', 'Custom Kobold Raffle Winner', 'Exclusive custom artwork created for the raffle winner.')">
+              <img src="custom_kobold_created_for_the_raffle_winner__by_gavrilarts_dhr99h2-fullview.jpg" alt="Custom Kobold Raffle Winner" loading="lazy">
+              <div class="portfolio-overlay">
+                <span class="cat-tag">Special Commission</span>
+                <h4>Raffle Winner Kobold</h4>
+                <p><i class="fa-solid fa-magnifying-glass-plus"></i> Expand Artwork</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4: Anthro Dragon 1 -->
+          <div class="portfolio-item" data-category="kobolds custom">
+            <div class="portfolio-card" onclick="openLightbox('anthro_dragon___adoptable__closed__by_gavrilarts_dj1qnxf-fullview.jpg', 'Anthro Dragon Fighter', 'Anthropomorphic dragon warrior stance.')">
+              <img src="anthro_dragon___adoptable__closed__by_gavrilarts_dj1qnxf-fullview.jpg" alt="Anthro Dragon Fighter" loading="lazy">
+              <div class="portfolio-overlay">
+                <span class="cat-tag">Anthro Dragon</span>
+                <h4>Anthro Dragon Fighter</h4>
+                <p><i class="fa-solid fa-magnifying-glass-plus"></i> Expand Artwork</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5: Anthro Dragon 2 -->
+          <div class="portfolio-item" data-category="kobolds custom">
+            <div class="portfolio-card" onclick="openLightbox('anthro_dragon___adoptable__closed__by_gavrilarts_dj1qnxy-fullview.jpg', 'Anthro Dragon Stance', 'Armored dragon combat pose illustration.')">
+              <img src="anthro_dragon___adoptable__closed__by_gavrilarts_dj1qnxy-fullview.jpg" alt="Anthro Dragon Stance" loading="lazy">
+              <div class="portfolio-overlay">
+                <span class="cat-tag">Anthro Dragon</span>
+                <h4>Anthro Dragon Stance</h4>
+                <p><i class="fa-solid fa-magnifying-glass-plus"></i> Expand Artwork</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6: Fire Fox Adoptable -->
+          <div class="portfolio-item" data-category="adoptables custom">
+            <div class="portfolio-card" onclick="openLightbox('fire_fox___adoptable__closed__by_gavrilarts_dh775sg-fullview.jpg', 'Fire Fox Adoptable (CLOSED)', 'Elemental fire fox character with mystical tail flames.')">
+              <img src="fire_fox___adoptable__closed__by_gavrilarts_dh775sg-fullview.jpg" alt="Fire Fox Adoptable" loading="lazy">
+              <div class="portfolio-overlay">
+                <span class="cat-tag">Adoptable Closed</span>
+                <h4>Fire Fox Elemental</h4>
+                <p><i class="fa-solid fa-magnifying-glass-plus"></i> Expand Artwork</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 7: Kobold Adoptable Classic -->
+          <div class="portfolio-item" data-category="kobolds adoptables">
+            <div class="portfolio-card" onclick="openLightbox('kobold_adoptable__closed__by_gavrilarts_dhowy04-fullview.jpg', 'Kobold Adventurer (CLOSED)', 'Kobold adventurer with cloak and exploration gear.')">
+              <img src="kobold_adoptable__closed__by_gavrilarts_dhowy04-fullview.jpg" alt="Kobold Adventurer" loading="lazy">
+              <div class="portfolio-overlay">
+                <span class="cat-tag">Adoptable Closed</span>
+                <h4>Kobold Adventurer</h4>
+                <p><i class="fa-solid fa-magnifying-glass-plus"></i> Expand Artwork</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Adoptables & Auctions Section -->
+    <section id="adoptables" class="section adoptables-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Character Sales & Auctions</span>
+          <h2 class="section-title"><i class="fa-solid fa-gavel text-accent"></i> Active & Past Adoptables</h2>
+          <p class="section-description">
+            Adoptables are unique, 1-of-1 character designs created by me. When purchased, the buyer acquires full personal ownership and character visual rights!
+          </p>
+        </div>
+
+        <!-- Featured Active Adoptable -->
+        <div class="active-auction-card">
+          <div class="auction-status-ribbon">
+            <span class="pulse-dot"></span> ACTIVE AUCTION
+          </div>
+
+          <div class="auction-grid">
+            <div class="auction-img-col">
+              <img src="necro_kobold_up_for_adopt__open___15_08_2026__by_gavrilarts_dmn1uhq-fullview.jpg" alt="Necro Kobold Open Adoptable" class="auction-img" onclick="openLightbox('necro_kobold_up_for_adopt__open___15_08_2026__by_gavrilarts_dmn1uhq-fullview.jpg', 'Necro Kobold (Open Adoptable)', 'Full high-res view of the Necro Kobold adoptable.')">
+            </div>
+
+            <div class="auction-info-col">
+              <span class="adopt-category"><i class="fa-solid fa-skull"></i> Creature Design • Kobold Necromancer</span>
+              <h3 class="auction-title">Necro Kobold Adoptable</h3>
+              <p class="auction-description">
+                Highly detailed Kobold character featuring mystical necromancer themes, skull staff, and ornate robes. Includes high-resolution un-watermarked artwork files upon auction win.
+              </p>
+
+              <div class="auction-details-box">
+                <div class="detail-item">
+                  <span class="detail-label">Auction Status</span>
+                  <span class="detail-value text-success"><i class="fa-solid fa-circle-check"></i> BIDDING OPEN</span>
+                </div>
+                <div class="detail-item">
+                  <span class="detail-label">Official Platform</span>
+                  <span class="detail-value"><i class="fa-solid fa-gavel"></i> YCH.commishes</span>
+                </div>
+              </div>
+
+              <div class="auction-cta">
+                <a href="https://ych.commishes.com/user/gavrilart/" target="_blank" rel="noopener" class="btn btn-primary btn-lg btn-block">
+                  <i class="fa-solid fa-gavel"></i> Place Bid on YCH.commishes
+                </a>
+                <a href="https://discord.com/users/megazhero" target="_blank" class="btn btn-outline btn-block mt-2">
+                  <i class="fa-brands fa-discord"></i> Inquire on Discord (@megazhero)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Previous Adoptables Grid -->
+        <h3 class="subheading mt-5 text-center"><i class="fa-solid fa-clock-rotate-left"></i> Previous Adoptables (Sold / Closed)</h3>
+        <div class="past-adoptables-grid">
+          <div class="past-adopt-card">
+            <img src="adoptable___custom_kobold_fighter__closed__by_gavrilarts_dhrqb5b-fullview.jpg" alt="Kobold Fighter">
+            <div class="past-adopt-info">
+              <h4>Custom Kobold Fighter</h4>
+              <span class="badge-closed">CLOSED</span>
+            </div>
+          </div>
+
+          <div class="past-adopt-card">
+            <img src="anthro_dragon___adoptable__closed__by_gavrilarts_dj1qnxf-fullview.jpg" alt="Anthro Dragon">
+            <div class="past-adopt-info">
+              <h4>Anthro Dragon</h4>
+              <span class="badge-closed">CLOSED</span>
+            </div>
+          </div>
+
+          <div class="past-adopt-card">
+            <img src="fire_fox___adoptable__closed__by_gavrilarts_dh775sg-fullview.jpg" alt="Fire Fox">
+            <div class="past-adopt-info">
+              <h4>Fire Fox Elemental</h4>
+              <span class="badge-closed">CLOSED</span>
+            </div>
+          </div>
+
+          <div class="past-adopt-card">
+            <img src="kobold_adoptable__closed__by_gavrilarts_dhowy04-fullview.jpg" alt="Kobold Adventurer">
+            <div class="past-adopt-info">
+              <h4>Kobold Adventurer</h4>
+              <span class="badge-closed">CLOSED</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Terms & FAQ Section -->
+    <section id="terms" class="section terms-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">Workflow & Policies</span>
+          <h2 class="section-title">How It Works, Terms & FAQ</h2>
+          <p class="section-description">Everything you need to know before ordering a commission.</p>
+        </div>
+
+        <!-- 4 Step Process -->
+        <div class="process-steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Briefing & Contact</h3>
+            <p>Send me your character references, desired pose, background ideas, and overall concept.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Rough Sketch Approval</h3>
+            <p>Upon initial payment, I create a rough composition sketch for pose & anatomy feedback.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Lineart & Rendering</h3>
+            <p>I proceed to clean lineart, lighting, and rendering. Regular WIP updates sent via Discord.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h3>Final HD Delivery</h3>
+            <p>Receive your ultra high-res files (300 DPI PNG with transparent & scene backgrounds).</p>
+          </div>
+        </div>
+
+        <div class="terms-grid mt-5">
+          <!-- Do's and Don'ts -->
+          <div class="terms-card dos-donts">
+            <h3><i class="fa-solid fa-list-check"></i> Content Guidelines (Do's & Don'ts)</h3>
+            
+            <div class="dos-box">
+              <h4 class="text-success"><i class="fa-solid fa-circle-check"></i> WHAT I DRAW (YES):</h4>
+              <ul>
+                <li>Anthro / Furry Characters, Kobolds & Dragons</li>
+                <li>Fantasy Creatures, D&D / Tabletop RPG Art</li>
+                <li>Original Characters (OCs) & Fanart</li>
+                <li>Armors, Weapons, Magic Effects & Scenery</li>
+              </ul>
+            </div>
+
+            <div class="donts-box mt-3">
+              <h4 class="text-danger"><i class="fa-solid fa-circle-xmark"></i> WHAT I DON'T DRAW (NO):</h4>
+              <ul>
+                <li>Hate speech, offensive or discriminatory symbols</li>
+                <li>Excessive / offensive gore</li>
+                <li>Exact style replicas without permission</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- TOS Rules -->
+          <div class="terms-card tos-rules">
+            <h3><i class="fa-solid fa-scale-balanced"></i> Terms of Service & Payment</h3>
+            
+            <ul class="tos-list">
+              <li>
+                <strong><i class="fa-solid fa-credit-card"></i> Payment Methods:</strong>
+                I accept PayPal, Stripe, and YCH.commishes invoices. All invoices are billed in USD ($).
+              </li>
+              <li>
+                <strong><i class="fa-solid fa-hand-holding-dollar"></i> Payment Schedule:</strong>
+                100% upfront or 50% after rough sketch approval and 50% prior to final high-res file delivery.
+              </li>
+              <li>
+                <strong><i class="fa-solid fa-copyright"></i> Usage Rights:</strong>
+                Standard commissions include **Personal Use** (avatars, social media, RPG sheets). For commercial projects (games, books, merch), select the Commercial License option.
+              </li>
+              <li>
+                <strong><i class="fa-solid fa-rotate-left"></i> Refund Policy:</strong>
+                100% refund if work has not started. Partial refund if sketch phase is completed.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-container mt-5">
+          <h3 class="text-center mb-4"><i class="fa-regular fa-circle-question"></i> Frequently Asked Questions (FAQ)</h3>
+
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span>How long does a commission take to complete?</span>
+                <i class="fa-solid fa-chevron-down icon-arrow"></i>
+              </button>
+              <div class="accordion-content">
+                <p>Typical turnaround time is <strong>5 to 14 business days</strong>, depending on background complexity and character count. I keep active communication throughout the process via Discord!</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span>Can I request revisions during the process?</span>
+                <i class="fa-solid fa-chevron-down icon-arrow"></i>
+              </button>
+              <div class="accordion-content">
+                <p>Yes! Pose, expression, and layout revisions are free during the <strong>Rough Sketch Stage</strong>. Major structural changes requested after lineart or coloring phase may incur an extra fee.</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span>How should I provide character references?</span>
+                <i class="fa-solid fa-chevron-down icon-arrow"></i>
+              </button>
+              <div class="accordion-content">
+                <p>You can send image files (Ref Sheets, past artwork, color palettes) or describe your character in detail if it's a new design. Visual references yield the best results!</p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button class="accordion-header">
+                <span>What file format and resolution will I receive?</span>
+                <i class="fa-solid fa-chevron-down icon-arrow"></i>
+              </button>
+              <div class="accordion-content">
+                <p>All final artworks are delivered as 300 DPI high-resolution PNG files (typically 3500px - 5000px), including both transparent background and full scene versions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightboxModal" class="lightbox-modal" onclick="closeLightbox(event)">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <button class="lightbox-close" onclick="closeLightboxDirect()">&times;</button>
+      <img id="lightboxImg" src="" alt="Expanded View">
+      <div class="lightbox-caption">
+        <h4 id="lightboxTitle"></h4>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastNotification" class="toast-notification">
+    <i class="fa-solid fa-circle-check"></i> <span id="toastMsg">Order summary copied successfully!</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="brand-logo">
+          <span class="logo-mark"><i class="fa-solid fa-dragon"></i></span>
+          <span class="logo-text">Gavril<span class="highlight">Art</span></span>
+        </div>
+        <p>Digital fantasy art, character design, and exclusive 1-of-1 adoptables.</p>
+        <p class="repo-link">
+          <i class="fa-brands fa-github"></i> Official Repository: <a href="https://github.com/gabellaurent/gavrilArt" target="_blank" rel="noopener">github.com/gabellaurent/gavrilArt</a>
+        </p>
+      </div>
+
+      <div class="footer-col links-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#calculator">Calculator</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#adoptables">Adoptables</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col social-footer-col">
+        <h4>Socials & Contact</h4>
+        <div class="footer-social-list">
+          <a href="https://x.com/meitsmega" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter"></i> Twitter / X (@meitsmega)</a>
+          <a href="https://www.deviantart.com/gavrilarts" target="_blank" rel="noopener"><i class="fa-brands fa-deviantart"></i> DeviantArt (gavrilarts)</a>
+          <a href="https://www.reddit.com/user/Gavrilart/" target="_blank" rel="noopener"><i class="fa-brands fa-reddit-alien"></i> Reddit (Gavrilart)</a>
+          <a href="https://ych.commishes.com/user/gavrilart/" target="_blank" rel="noopener"><i class="fa-solid fa-gavel"></i> YCH.commishes (gavrilart)</a>
+          <a href="https://discord.com/users/megazhero" target="_blank" rel="noopener"><i class="fa-brands fa-discord"></i> Discord (megazhero)</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom text-center">
+      <div class="container">
+        <p>&copy; 2026 GavrilArt. All rights reserved. Designed for Online Art Commissions & Global Sales.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
